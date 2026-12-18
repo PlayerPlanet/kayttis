@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<title>Hanax – Reflektio</title>
+<link rel="stylesheet" href="reflection.css">
+</head>
+<body>
+
+<section class="page page-1">
+  <header class="top">
+    <img src="assets/hanax-lockup.svg" alt="Hanax">
+    <div class="meta"><b>Reflektio</b> · Protobooklet · 18.12.2026</div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p class="kicker">Käyttäjälähtöinen tuotekehitysprojekti · Ryhmä 1</p>
+      <h1>Mitä protobookletiin päätyi – ja miksi?</h1>
+      <p class="sub">Reflektio Hanaxin protobookletista: valinnat, puuttuvat asiat ja se, mitä toivoisin tulevien kurssilaisten näkevän.</p>
+      <div class="meta"><span>Konsta Kiirikki</span><span class="dot"></span><span>Palautus 18.12.2026</span><span class="dot"></span><span>Sanamäärä n. 700</span></div>
+    </div>
+
+    <div class="intro">
+      Hanaxin tarina ei ole suoraviivainen. Se alkoi tiskikoneen hanasta, kävi läpi 105 ideaa, kaksi eri käyttäjäryhmää, pahvimockupin, Vercel-sovelluksen ja päätyi lopulta Raspberry Pi -prototyyppiin, joka lukee oikeita antureita killan keittiössä. Protobookletissa halusin näyttää juuri tämän matkan enkä pelkkää valmista konseptia.
+    </div>
+
+    <article class="sec">
+      <div class="side"><div class="no">01</div><div class="tag">Sisältö ja rajaukset</div></div>
+      <div>
+        <h2>Mitä päädyin sisällyttämään ja mitä jätin pois?</h2>
+        <p>Päädyin käyttämään rakennetta, jossa jokainen sivu kertoo sekä nykytilanteen että sen, miten siihen päädyttiin. Halusin korostaa erityisesti ongelman, käyttäjäryhmän ja ratkaisun kehitystä kurssin aikana, koska meidän projektissamme mikään niistä ei ollut valmis alussa. Siksi jokaisella sivulla on käännekohdat ja haasteet → ratkaisut -parit sekä suoria lainauksia RT7:n ja RT8:n palautteista. Esimerkiksi RT7:n kysymys ”Kumpi napin väreistä (vihreä, punainen) tarkoittaa, että laite on pois päältä?” osoittaa konkreettisemmin kuin mikään yleisluonteinen väite, miksi väreistä luovuttiin ja tila alettiin kirjoittaa sanana.</p>
+        <p>Visuaaleiksi valitsin oikeita kurssimateriaaleja: RT4:n havainnekuvan eteisen paneelista, RT5:n konseptiesitteen, RT8:n kaksi prototyyppinäkymää ja aidon testitilannekuvan. En halunnut tehdä esseetä, joten tiivistin tekstit bulleteiksi ja jätin pois muun muassa koko 105 idean listan, haastattelujen henkilökuvaukset ja teknisen arkkitehtuurin yksityiskohdat. Jätin pois myös brändin ja loppudemon markkinointimateriaalit, koska ne kertovat valmiista konseptista eivätkä siitä oppimisprosessista, jota tuleva opiskelija tarvitsee. Yhden sivun rajoite pakotti valitsemaan: otin mukaan vain ne asiat, jotka muuttivat päätöstä. Tärkein valinta oli nostaa näkyviin myös hylätyt ideat – automaattinen hanan sulkija, eteisen paneeli, pohjapiirros ja älylaiteintegraatiot – koska oppi on nimenomaan siinä, miksi ne hylättiin. En myöskään esittänyt ryhmän sisäisiä rooleja tai viikkotapaamisia, koska ne eivät auta ymmärtämään tuotekehityksen kulkua.</p>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="foot"><span>Aalto-yliopisto · Käyttäjälähtöinen tuotekehitysprojekti 2026 · Ryhmä 1</span><span class="pno"><span>01</span> / 02</span></footer>
+</section>
+
+<section class="page page-2">
+  <header class="top">
+    <img src="assets/hanax-lockup.svg" alt="Hanax">
+    <div class="meta"><b>Reflektio</b> · Protobooklet · 18.12.2026</div>
+  </header>
+
+  <main>
+    <article class="sec">
+      <div class="side"><div class="no">02</div><div class="tag">Esimerkkien ajoitus</div></div>
+      <div>
+        <h2>Missä kohtaa kurssia muiden esimerkeistä olisi ollut hyötyä?</h2>
+        <p>Esimerkkejä muiden projekteista olisi ollut hyötyä jo heti kurssin alussa, kun kävimme tiimisopimusta läpi. Silloin emme tienneet, miltä valmis kurssiprojekti näyttää ja kuinka paljon aikaa mihinkin vaiheeseen kannattaa varata. Konkreettisesti tämä näkyi RT4:ssä: tuotimme 105 ideaa ja käytimme paljon aikaa ideointiin, vaikka suurin osa niistä karsiutui myöhemmin. Toinen hyvä hetki olisi ollut RT7:n pilottitestin rakentaminen. Teimme pahvisen eteispaneelin ja paperimagneeteista katkaisijat, mutta emme oikein tienneet, kuinka paljon yksityiskohtia testattavalta protolta kannattaa vaatia. Kolmas ja tärkein hetki oli RT8:n jälkeen, kun aloimme rakentaa oikeaa Raspberry Pi -prototyyppiä ja viimeistellä loppudemon tarinaa. Silloin olisi auttanut nähdä, millaisia prototyyppejä muilla ryhmillä oli samassa vaiheessa ja miten he olivat ratkaisseet sen, että testit voivat muuttaa konseptia vielä myöhään.</p>
+        <p>Meillä oli jo renderöintejä HX-P-paneelista ja tarina eteisen paneelista ennen kuin päädyimme puhelinsovellukseen. Aikaisempi esimerkki olisi auttanut ymmärtämään, että konseptin voi ja kuuluukin muuttua testien perusteella – eikä kaikkia materiaaleja tarvitse tehdä ennen kuin suunta on varma. Erityisesti olisin kaivannut esimerkkiä siitä, kuinka paljon testituloksia kannattaa odottaa ennen kuin rakentaa oikeaa prototyyppiä.</p>
+      </div>
+    </article>
+
+    <article class="sec">
+      <div class="side"><div class="no">03</div><div class="tag">Mitä seuraaville</div></div>
+      <div>
+        <h2>Mitä asioita projekteista on tärkeää sisällyttää protobooklettiin?</h2>
+        <p>Tärkeintä on mielestäni näyttää, miten ensisijainen käyttäjäryhmä valikoitui ja täsmentyi eri tehtävien kautta. Meillä käyttäjäryhmä ehti muuttua useasti: RT5:ssä valitsimme teknologiasta innostuneet nuoret aikuiset, RT7:n jälkeen siirryimme omakotitalossa asuviin, ja RT8 laajensi toissijaisia ryhmiä mökkeihin ja lyhytvuokraajiin. Pelkkä lopputulos ”omakotitalon omistaja” ei opeta vielä mitään; sen sijaan havainto, että opiskelijat pienissä asunnoissa eivät innostuneet ja testaajat sanoivat hankkivansa laitteen vanhemmilleen, selittää ratkaisun.</p>
+        <p>Yhtä tärkeää on kuvata kaikki prototyypin iteraatiot pahvimockupista Vercel-sovellukseen ja siitä oikeaan Pi- ja kameramalliin sekä se, mitkä asiat jäivät testaamatta. Lisäksi protobookletissa pitää kertoa rehellisesti, että kytkentä oli simuloitu ja luokittimen ”kiinni”-aineisto oli vain yhden päivän jaksolta. Tuleva opiskelija hyötyy eniten siitä, että näkee, mitkä asiat olivat vasta konseptia ja mitkä oikeasti toimivat. Myös se, että RT8:ssa testattiin kahta eri näkymää ja kuutta skenaariota, on tärkeä yksityiskohta: se näyttää, että testaaminen oli suunniteltu eikä vain satunnaista kokeilua.</p>
+      </div>
+    </article>
+
+    <article class="sec">
+      <div class="side"><div class="no">04</div><div class="tag">Muutkin kuin testit</div></div>
+      <div>
+        <h2>Mitä muuta ratkaisuun vaikutti?</h2>
+        <p>Ratkaisuun vaikuttivat myös ryhmän sisäinen toiminta ja käytännön rajoitteet. Jo RT5:n haastatteluissa paneeli valittiin, koska se ratkaisi usean laitteen riskit, vaikka automaattinen hanan sulkija olisi ollut teknisesti suoraviivaisempi. Pohjapiirros jäi pois osin siksi, että sen piirtäminen koettiin käyttöönoton kynnykseksi, mutta myös siksi, että listan toteuttaminen oli yksinkertaisempaa. Etäsulkeminen olisi vaatinut omat sulkuventtiilit, emmekä halunneet laajentaa projektia siihen. Killan kahvinkeittimiä emme halunneet katkaista, joten Pi jätettiin lukemaan antureita ja kytkentä simuloitiin selaimeen. Lisäksi ryhmä päätti aivan loppuvaiheessa yhtenäistää kaiken materiaalin puhelinsovelluksen tarinaan, vaikka HX-P-paneelista oli jo tehty renderöintejä ja videoita. Tämä oli ryhmän oma päätös, ei uusi testitulos, ja se on mielestäni hyvä mainita, koska se auttaa ymmärtämään, miksi lopputulos näyttää erilaiselta kuin välivaiheen materiaalit.</p>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="foot"><span>Aalto-yliopisto · Käyttäjälähtöinen tuotekehitysprojekti 2026 · Ryhmä 1</span><span class="pno"><span>02</span> / 02</span></footer>
+</section>
+
+</body>
+</html>

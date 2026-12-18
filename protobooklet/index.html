@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<title>Hanax – Protobooklet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================== PAGE 1 ============================== -->
+<section class="page" id="sivu-1">
+  <header class="top">
+    <img class="logo" src="assets/hanax-lockup-on-dark.svg" alt="Hanax">
+    <div class="doc-meta"><span><b>Protobooklet</b> · Ryhmä 1</span><span class="dot"></span><span>Käyttäjälähtöinen tuotekehitysprojekti 2026</span></div>
+  </header>
+
+  <main class="content">
+    <div class="p1-grid">
+      <div class="p1-left">
+        <p class="kicker"><span class="n">01</span>Projektin tiivis yleisesittely</p>
+        <h1 class="h1-hero">Hanax</h1>
+        <p class="tagline">Unohtuiko kodinkone päälle?<br><em>Hanax tietää.</em></p>
+        <p class="p1-lead">Hanax on yhden kysymyksen tuote: jäikö kotiin jotain päälle, kun lähdin? Pieni sensori katsoo tavallista hanaa ja lukee pistorasioita – puhelin kertoo vastauksen myös bussissa.</p>
+
+        <div class="facts">
+          <div class="fact"><div class="k">Ongelma</div><div class="v">Kotoa lähtiessä jää herkästi jokin kodinkone tai tiskikoneen hana päälle – eikä perässä ehdi tarkistaa.</div></div>
+          <div class="fact"><div class="k">Ratkaisu</div><div class="v">Pieni sensori lukee laitteen tilan. Puhelimen yksi lista näyttää, mikä on päällä ja milloin tieto on viimeksi tarkistettu.</div></div>
+          <div class="fact"><div class="k">Käyttäjäryhmä</div><div class="v">Omakotitalossa asuvat keski-ikäiset, joilla on kiireinen arki. <span class="sub">Lisäksi mökkien omistajat, lyhytvuokraajat ja aikuiset lapset vanhempiensa kodista huolehtimassa.</span></div></div>
+          <div class="fact"><div class="k">Prototyyppi</div><div class="v">Raspberry Pi lukee killan keittiössä kahden kahvinkeittimen pistorasioita, valoja ja kameralla tiskikoneen hanan venttiiliä. Live-web-sovellus; kytkentä on simuloitu ja HX-01 on konseptimalli.</div></div>
+          <div class="fact"><div class="k">Ryhmä</div><div class="v"><span class="small">Ryhmä 1 · Aalto-yliopisto 2026: Sampo Aura, Daniel Kvintus, Nikolas Juhava, Konsta Kiirikki, Mikko Luhtaneva, Mikko Parvela, Milko Roine, Jami Ylikulju.</span></div></div>
+        </div>
+
+        <div class="card insight">
+          <div class="label" style="margin-bottom:1mm">Ydinhavainto kurssin varrelta</div>
+          <p><b>Tavallisessa hanassa ei ole elektroniikkaa.</b> Siksi älykotijärjestelmät eivät näe sitä. Hanax katsoo venttiiliä kameralla ja lukee sen asennon kuvasta – ja sama sensori sopii myös lieteen, kahvinkeittimeen ja valoihin.</p>
+        </div>
+      </div>
+
+      <div class="p1-right">
+        <figure class="hero-plate">
+          <img src="assets/sink.jpg" alt="HX-01-sensori tiskikoneen hanan vieressä keittiössä">
+          <div class="plate-tag"><span>HX-01 · Sensori</span><span>Konseptimalli</span></div>
+          <figcaption class="plate-cap">HX-01-sensori tiskikoneen hanan vieressä. Prototyypin kameramalli lukee saman venttiilin asennon killan keittiössä.</figcaption>
+        </figure>
+
+        <div class="card flow-card">
+          <div class="label muted">Yhdellä vilkaisulla: ongelma → ratkaisu → käyttäjä</div>
+          <div class="flow">
+            <div class="node">
+              <div class="n">01 · ONGELMA</div>
+              <b>Epävarmuus ovella ja matkalla</b>
+              <p>Jäikö hana, liesi vai kahvinkeitin päälle? Vastaus puuttuu, kun bussi lähtee.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="node">
+              <div class="n">02 · RATKAISU</div>
+              <b>Sensori + yksi lista</b>
+              <p>HX-01 lukee laitteen tilan. Puhelin näyttää PÄÄLLÄ / POIS ja tuoreuden aikaleimalla.</p>
+            </div>
+            <div class="arr">→</div>
+            <div class="node">
+              <div class="n">03 · KÄYTTÄJÄ</div>
+              <b>Kiireinen omakotitalon omistaja</b>
+              <p>Monta laitetta ja huonetta; ei ehdi kiertää taloa tarkistuskierrosta joka aamu.</p>
+            </div>
+          </div>
+          <div class="flow-foot">
+            <span><b>Ei uusia älylaitteita</b></span>
+            <span><b>Ei putki- tai sähkötöitä</b></span>
+            <span><b>Paikallinen käsittely</b> – tavoite</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot"><span>Aalto-yliopisto · Käyttäjälähtöinen tuotekehitysprojekti 2026 · Ryhmä 1</span><span class="pno"><span>01</span> / 05</span></footer>
+</section>
+
+<!-- ============================== PAGE 2 ============================== -->
+<section class="page" id="sivu-2">
+  <header class="top">
+    <img class="logo" src="assets/hanax-lockup-on-dark.svg" alt="Hanax">
+    <div class="doc-meta"><span><b>Protobooklet</b> · Ryhmä 1</span><span class="dot"></span><span>Ongelmakenttä</span></div>
+  </header>
+
+  <main class="content">
+    <div class="title-row">
+      <div><p class="kicker"><span class="n">02</span>Ongelmakenttä</p><h1>Ongelmakenttä</h1></div>
+      <p class="sub">Vesihanasta kaikkien kodinkoneiden tilaan – ja lopulta epävarmuuteen kotoa lähdön jälkeen. Rajaus muuttui jokaisen testin jälkeen.</p>
+    </div>
+
+    <div class="p2-top">
+      <div class="p2-left">
+        <div class="block">
+          <div class="label"><span class="idx">A</span>Lähtökohta · RT3–RT4</div>
+          <p class="small">RT3 valitsi vesihanaongelman: hana jää auki → vesivahingon riski. Pöytätutkimus teki ongelmasta taloudellisen ja konkreettisen.</p>
+          <div class="p2-numbers">
+            <div class="stat"><b>100</b><span>vesivahinkoa päivässä Suomessa</span></div>
+            <div class="stat"><b>90 %</b><span>kodinkonevahingoista astianpesukoneista</span></div>
+            <div class="stat"><b>4–5 t€</b><span>keskimääräinen vahinko</span></div>
+          </div>
+          <p class="xs muted" style="margin-top:1.2mm">RT4 valitsi 3 osaongelmaa: hanaa ei muista sulkea · ei jaksa sulkea · vakuutus ei aina korvaa.</p>
+        </div>
+
+        <div class="block">
+          <div class="label"><span class="idx">B</span>Käännekohdat ongelmakentän rajauksessa</div>
+          <div class="k-list">
+            <div class="k-item"><div class="date">RT4–RT5</div><p><b>105 ideasta kahteen konseptiin.</b> Automaattinen hanan sulkija vs. eteisen paneeli. Haastatteluissa sulkija oli liian kapea – ihmisiä kiinnosti myös liesi, valot ja kahvinkeitin. Paneeli valittiin.</p></div>
+            <div class="k-item"><div class="date">RT7</div><p><b>Pilottitesti.</b> Pahvimockup lasihuoneessa. Ongelma todellinen, mutta pelkkä eteisen näyttö ei riitä: kotoa lähdettyä ei voi tarkistaa, ja värit hämmentävät.</p></div>
+            <div class="k-item"><div class="date">RT8</div><p><b>Käyttäjätesti.</b> 8 testihenkilöä 30–80 v. Integraatiot toistuivat, mutta useilla oli jo useita sovelluksia. Jäljelle jäi tavallisten laitteiden tila ilman uusia älylaitteita.</p></div>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="label"><span class="idx">C</span>Haasteet → ratkaisut</div>
+          <div class="hs-list">
+            <div class="hs"><div class="h"><span class="k">Haaste</span>Hanaongelma liian kapea</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>Laajennettiin kodinkoneiden tilan valvontaan (RT5).</div></div>
+            <div class="hs"><div class="h"><span class="k">Haaste</span>Testaajat väärästä kohderyhmästä (RT7)</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>RT8:aan 8 omistusasujaa, 30–80 v, 4 kaupungista.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2-right">
+        <div class="paper evidence">
+          <div class="ev-img">
+            <div class="imgwrap"><img src="assets/rt4-panel.png" alt="RT4-havainnekuva eteisen ohjauspaneelista ja hanan sensorista"></div>
+            <div class="cap"><b>RT4 · havainnekuva 21.9.2026.</b> Eteisen paneeli: HANA, PYYKKIKONE ja UUNI punaisilla ja vihreillä korteilla.</div>
+          </div>
+          <div class="ev-copy">
+            <div class="label">Ryhmätehtävä 7 · palaute, joka muutti rajausta</div>
+            <div class="quote"><p>”Kodin ulkopuolelta ei voi enää tarkistaa, että laitteet ovat pois päältä.”</p><span class="src">RT7 · testihenkilön kehityskohde</span></div>
+            <div class="quote"><p>”Ei riitä, että päätteestä näkee laitteen tilan, sitä pitäisi pystyä myös muuttamaan.”</p><span class="src">RT7 · testihenkilön kehityskohde</span></div>
+            <div class="quote"><p>”Kumpi napin väreistä (vihreä, punainen) tarkoittaa, että laite on pois päältä?”</p><span class="src">RT7 · testihenkilön kysymys</span></div>
+            <div class="consequence"><b>→ Seuraus:</b> tila alettiin kertoa sanana, oranssi jäi ainoaksi väriksi – ja eteisen paneelin rinnalle tuli puhelin.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="final-problem">
+      <div class="lab">Lopullinen rajattu ongelma</div>
+      <p>Kiireinen omakotitalon omistaja ei ehdi eikä muista tarkistaa kaikkia laitteita lähtiessään. Epävarmuus jatkuu matkalla, koska nykyiset älykotiratkaisut näkevät vain älylaitteet – tavallinen hana ja liesi jäävät katveeseen.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-head"><div class="label" style="margin:0">Ongelman rajauksen aikajana</div><div class="xs mono muted">Hylätty idea näkyy yliviivattuna · valittu suunta kirkkaana</div></div>
+      <div class="tl-track">
+        <div class="tl-node"><div class="when">RT3–RT4 · syksy</div><b>Vesihana</b><p>Hana jää auki → vesivahingon riski. 105 ideaa, kolme osaongelmaa.</p></div>
+        <div class="tl-node"><div class="when">RT5 · haastattelut</div><b>Kaksi konseptia</b><p>Hanan sulkija vs. eteisen paneeli. Paneeli valitaan; alustava käyttäjäryhmä nuoret aikuiset.</p></div>
+        <div class="tl-node"><div class="when">RT7 · pilottitesti</div><b>Pahvi + paperimagneetit</b><p>Ongelma todellinen, UI intuitiivinen. Värit, etätarkistus ja sammuttaminen esiin.</p></div>
+        <div class="tl-node"><div class="when">RT8 · käyttäjätesti</div><b>Vercel-app, 8 käyttäjää</b><p>Kaksi näkymää ja 6 skenaariota. Integraatiot vs. tavalliset laitteet; asennus ja pilvi mietityttävät.</p></div>
+        <div class="tl-node"><div class="when">Loppudemo</div><b>Seuranta, ei ohjaus</b><p>Yksi sensori + yksi lista puhelimessa. Yksi kysymys: jäikö jotain päälle?</p></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot"><span>Aalto-yliopisto · Käyttäjälähtöinen tuotekehitysprojekti 2026 · Ryhmä 1</span><span class="pno"><span>02</span> / 05</span></footer>
+</section>
+
+<!-- ============================== PAGE 3 ============================== -->
+<section class="page" id="sivu-3">
+  <header class="top">
+    <img class="logo" src="assets/hanax-lockup-on-dark.svg" alt="Hanax">
+    <div class="doc-meta"><span><b>Protobooklet</b> · Ryhmä 1</span><span class="dot"></span><span>Käyttäjäryhmä ja arvolupaus</span></div>
+  </header>
+
+  <main class="content">
+    <div class="title-row">
+      <div><p class="kicker"><span class="n">03</span>Käyttäjäryhmä ja arvolupaus</p><h1>Käyttäjä ja arvolupaus</h1></div>
+      <p class="sub">Opiskelijoista omakotitaloihin – ja arvo, joka erottaa Hanaxin tavallisista älykodeista.</p>
+    </div>
+
+    <div class="p3-grid">
+      <div class="p3-left">
+        <div class="card accent group-card">
+          <div class="label">Ensisijainen käyttäjäryhmä</div>
+          <div class="big">Omakotitalossa asuvat keski-ikäiset, joilla on kiireinen arki ja monta muistettavaa laitetta.</div>
+          <div class="secondary"><b>Toissijaiset:</b> mökkien omistajat ja lyhytvuokraajat. <b>Ostaja on usein aikuinen lapsi</b>, joka huolehtii vanhempiensa kodista – moni testaaja sanoi hankkivansa Hanaxin vanhemmilleen.</div>
+        </div>
+
+        <div>
+          <div class="label"><span class="idx">A</span>Käyttäjäryhmän kehittyminen · käännekohdat</div>
+          <div class="evo">
+            <div class="row"><div class="when">RT5</div><p><b>Haastattelut.</b> Alussa neljä alustavaa ryhmää: stressaavat aikuiset, teknologia-intoilijat, unohtelevat ja vuokranantajat. Haastatteluissa ”unohtelevat” eivät kokeneet ongelmaa suurena; valittiin teknologiasta innostuneet nuoret aikuiset.</p></div>
+            <div class="row"><div class="when">RT7</div><p><b>Pilotti.</b> Opiskelijat pienissä asunnoissa eivät innostuneet: ongelma kasvaa talon mukana. Testaajat voisivat hankkia laitteen vanhemmilleen; mökki ja ovien lukitus nousivat esiin. <b>→ Rajattiin omakotitaloihin.</b></p></div>
+            <div class="row"><div class="when">RT8</div><p><b>8 käyttäjää.</b> 30–80-vuotiaat omistusasujat Helsingistä, Espoosta, Vantaalta ja Oulusta. Huomattiin, ettei ryhmä ole niin kapea: myös kerrostaloissa ja eri ikäiset käyttävät älykotilaitteita. Ensisijainen ryhmä pysyi; toissijaiset laajenivat.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p3-right">
+        <div class="card persona">
+          <div class="p-head">
+            <div class="label" style="margin:0">Käyttäjäprofiili · kooste RT8:sta (testihenkilöt 3, 7 ja 8)</div>
+            <div class="chip ghost">PERSONA</div>
+          </div>
+          <div class="who">
+            <div class="avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M9.5 20v-5.5h5V20"/></svg>
+            </div>
+            <div><div class="name">Kiireinen omakotitalon omistaja</div><div class="role">30–47 v · Espoo / Vantaa / Itä-Helsinki · omistusasunto</div></div>
+          </div>
+          <ul class="bullets">
+            <li>Omakotitalo, useita huoneita ja paljon laitteita: tarkistuskierros vie aikaa ennen lähtöä.</li>
+            <li>Kiireinen työarki; huoli herää usein vasta matkalla – bussissa tai pidemmällä reissulla.</li>
+            <li>Seuraa sähkön hintaa tai haluaa säästää; arvostaa helppoa asennusta ja selkeää listaa.</li>
+            <li>Hankkisi ratkaisun myös vanhemmilleen tai mökille; ei halua uutta älylaitejärjestelmää.</li>
+          </ul>
+          <div class="p-foot"><span class="chip">30–80 v</span><span class="chip">8 testihenkilöä</span><span class="chip">4 kaupunkia</span><span class="chip ghost">ei vaadi älylaitteita</span></div>
+        </div>
+
+        <div class="paper quotes-card">
+          <div class="label">RT8 · havaintoja, joista seurasi päätös</div>
+          <div class="q">
+            <div><blockquote>”Laitteiden valvominen etänä on hyödyllistä erityisesti asunnossa, jossa on monta kerrosta.”</blockquote><div class="conseq"><b>→</b> Sovellus puhelimeen, ei eteisen paneelia.</div></div>
+            <div class="to">→</div>
+          </div>
+          <div class="q">
+            <div><blockquote>”Pohjakaava on kätevä, mutta miten se piirretään alussa?”</blockquote><div class="conseq"><b>→</b> Lista valittiin; pohjapiirros jätettiin pois.</div></div>
+            <div class="to">→</div>
+          </div>
+          <div class="q">
+            <div><blockquote>”Vakituinen asukas pitää sovelluksen käytöstä, vaihtuvalle käyttäjälle sopivampi on paneeli.”</blockquote><div class="conseq"><b>→</b> Sovellus ensisijaiseksi; paneelista tuli hylätty konsepti.</div></div>
+            <div class="to">→</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="p3-bottom">
+      <div class="card accent valueprop">
+        <div class="label">Arvolupaus</div>
+        <div class="big">Pidä kotisi hallinnassa, <em>missä ikinä oletkin.</em></div>
+        <p>Yksi sensori seuraa mitä tahansa kodinkonetta – myös tavallista hanaa, joka ei ole älylaite. Puhelin kertoo yhdellä vilkaisulla, jäikö jotain päälle.</p>
+      </div>
+      <div class="card">
+        <div class="label">Haasteet → ratkaisut</div>
+        <div class="hs-list">
+          <div class="hs"><div class="h"><span class="k">Haaste</span>Opiskelijat eivät kokeneet ongelmaa omakseen (RT7)</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>Fokus omakotitaloihin; RT8:aan 8 omistusasujaa, 30–80 v.</div></div>
+          <div class="hs"><div class="h"><span class="k">Haaste</span>Käyttäjät vertasivat Google Homeen (RT8)</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>Terävöityi: lukee myös tavallisia laitteita yhdellä sensorilla.</div></div>
+          <div class="hs"><div class="h"><span class="k">Haaste</span>Asennuksen pelko ja pilvi-/yksityisyyshuoli (RT8)</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>Itsekiinnitys ja paikallinen käsittely; pilvettömyys tavoite.</div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot"><span>Aalto-yliopisto · Käyttäjälähtöinen tuotekehitysprojekti 2026 · Ryhmä 1</span><span class="pno"><span>03</span> / 05</span></footer>
+</section>
+
+<!-- ============================== PAGE 4 ============================== -->
+<section class="page" id="sivu-4">
+  <header class="top">
+    <img class="logo" src="assets/hanax-lockup-on-dark.svg" alt="Hanax">
+    <div class="doc-meta"><span><b>Protobooklet</b> · Ryhmä 1</span><span class="dot"></span><span>Ratkaisu</span></div>
+  </header>
+
+  <main class="content">
+    <div class="title-row">
+      <div><p class="kicker"><span class="n">04</span>Ratkaisu</p><h1>Ratkaisu</h1></div>
+      <p class="sub">Yksi sensori, yksi lista puhelimessa – seuranta, joka ei vaadi uusia älylaitteita tai uutta hanaa.</p>
+    </div>
+
+    <div class="p4-grid">
+      <div class="p4-left">
+        <div class="block">
+          <div class="label"><span class="idx">A</span>Ratkaisu nyt</div>
+          <ul class="bullets">
+            <li><b>HX-01 Sensori</b> (48 × 48 × 17 mm, konseptimalli) kiinnittyy tarra-, magneetti- tai pidikkeellä laitteen viereen.</li>
+            <li><b>Kamera</b> lukee tiskikoneen hanan venttiilin asennon; kahvinkeittimien älypistorasiat ja valot antavat sähkötiedon.</li>
+            <li><b>Puhelimen Hanax-sovellus:</b> yksi lista, tila aina sanana (PÄÄLLÄ / POIS) ja tuoreus: ”tarkistettu 12 s sitten”.</li>
+            <li><b>Prototyyppi killan keittiössä:</b> Raspberry Pi, MQTT ja kameramalli. Lukemat ovat oikeita; kytkentä on simuloitu.</li>
+          </ul>
+        </div>
+
+        <div class="block">
+          <div class="label"><span class="idx">B</span>Ratkaisun kehittyminen · käännekohdat</div>
+          <div class="k-list">
+            <div class="k-item"><div class="date">RT5</div><p><b>Sulkijasta paneeliin.</b> Pelkkä hanan sulkija oli liian kapea; paneeli ratkaisi usean laitteen riskit. Automaattinen hanan sulkija jäi pois.</p></div>
+            <div class="k-item"><div class="date">RT7–8</div><p><b>Paneelista puhelimeen.</b> Kotoa lähdettyä ei voi tarkistaa; sovellus kulkee bussissa. Etävalvonta koettiin hyödylliseksi erityisesti monikerroksisissa taloissa.</p></div>
+            <div class="k-item"><div class="date">RT8</div><p><b>Integraatioista yhteen sensoriin.</b> Usealla oli jo useita sovelluksia eikä uutta haluttu. Yksi sensori lukee myös tavalliset laitteet – ei uusia älylaitteita.</p></div>
+            <div class="k-item"><div class="date">Demo</div><p><b>Kaksi näkymää → lista.</b> Molemmat näkymät saivat kannatusta, mutta pohjapiirros vaatii asunnon piirtämisen. Lista on helpompi ottaa käyttöön.</p></div>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="label"><span class="idx">C</span>Haasteet → ratkaisut</div>
+          <div class="hs-list">
+            <div class="hs"><div class="h"><span class="k">Haaste</span>Tavallisessa hanassa ei ole elektroniikkaa</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>Kamera lukee venttiilin asennon; ei putkitöitä.</div></div>
+            <div class="hs"><div class="h"><span class="k">Haaste</span>Asennus pelotti, pilvi epäilytti (RT8)</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>Itsekiinnitys + paikallinen käsittely; pilvettömyys tavoite.</div></div>
+          </div>
+        </div>
+
+        <div class="block">
+          <div class="label"><span class="idx">D</span>Mitä jäi pois &amp; miksi</div>
+          <div class="drop-list">
+            <div class="drop-row"><div class="what">Automaattinen hanan sulkija</div><div class="why">liian kapea; ihmisiä kiinnosti moni muu laite (RT5)</div></div>
+            <div class="drop-row"><div class="what">Eteisen paneeli HX-P</div><div class="why">koti jää kotiin; tila haluttiin mukaan myös bussiin (RT7–RT8)</div></div>
+            <div class="drop-row"><div class="what">Pohjapiirrosnäkymä</div><div class="why">vaatii asunnon piirtämisen; lista helpompi (RT8)</div></div>
+            <div class="drop-row"><div class="what">Älylaiteintegraatiot</div><div class="why">useita sovelluksia ja laiteriippuvuutta; yksi sensori riittää (RT8)</div></div>
+            <div class="drop-row"><div class="what">Etäsulkeminen ja ohjaus</div><div class="why">vaatisi omat sulkuventtiilit; seuranta pysyy yksinkertaisena</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p4-right">
+        <div class="p4-visuals">
+          <div class="phone-card">
+            <div class="phone-frame"><span class="notch"></span><img src="assets/app-live-phone-crop.png" alt="Hanax-demosovellus puhelimen näytöllä"></div>
+            <div class="cap"><b>Kuvakaappaus demosovelluksesta.</b> Puhelinlista, tilat sanoina ja live-lukemat oikeista antureista.</div>
+          </div>
+
+          <div class="solution-side">
+            <div class="sensor-plate">
+              <img src="assets/hx01-front-callouts.jpg" alt="HX-01-sensorin konseptimalli mitoilla">
+              <div class="tagline-mini">HX-01 · 48 × 48 × 17 mm · konseptimalli</div>
+            </div>
+            <div class="card steps-card">
+              <div class="steps">
+                <div class="step"><div class="n">01 · KIINNITÄ</div><b>Tarra tai magneetti</b><p>Ei putki- tai sähkötöitä; sensori laitteen viereen.</p></div>
+                <div class="step"><div class="n">02 · KALIBROI</div><b>Kerran</b><p>Kamera katsoo vain rajattua kohdetta: venttiiliä tai nuppia.</p></div>
+                <div class="step"><div class="n">03 · SEURAA</div><b>Puhelimesta</b><p>Tila ja tuoreus: ”KIINNI · tarkistettu 12 s sitten”.</p></div>
+              </div>
+              <div class="sim-note"><b>Prototyyppi:</b> Pi lukee oikeita antureita (MQTT subscribe, ei publish). Kytkentä on simuloitu selaimessa, koska killan kahvinkeittimiä ei haluttu katkaista.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="iter-strip">
+          <div class="strip-head"><div class="label" style="margin:0">Ratkaisun iteraatiot · luonnos → väliversio → lopullinen</div><div class="xs mono muted">Oikeita kurssimateriaaleja ja -prototyyppejä</div></div>
+          <div class="iter-grid">
+            <div class="iter r7">
+              <div class="shot"><img src="assets/rt5-poster-panel.png" alt="RT5-konseptiesite: kodin ohjauspaneeli"></div>
+              <div class="meta"><div class="when">1 · Luonnos · RT5 / RT7</div><b>Eteisen ohjauspaneeli</b><p>Konseptiesite 9.10.2026. Pahvimockup ja paperimagneettikatkaisijat RT7:ssä.</p></div>
+            </div>
+            <div class="iter r8">
+              <div class="shot"><img src="assets/rt8-floorplan.png" alt="RT8-protoyyppi: pohjapiirrosnäkymä"><img src="assets/rt8-list.png" alt="RT8-protoyyppi: listanäkymä"></div>
+              <div class="meta"><div class="when">2 · Väliversio · RT8</div><b>Vercel-app: kaksi näkymää</b><p>Pohjapiirros ja lista, koti + mökki, 6 skenaariota ja tuoreusindikaattori.</p></div>
+            </div>
+            <div class="iter final">
+              <div class="shot"><img src="assets/app-live.png" alt="Lopullinen Hanax-demosovellus"></div>
+              <div class="meta"><div class="when">3 · Lopullinen · loppudemo</div><b>Pi + kamera + puhelinlista</b><p>Oikeat anturit, aikaleima ja ”EI TIETOA”, jos malli ei näe venttiiliä.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot"><span>Aalto-yliopisto · Käyttäjälähtöinen tuotekehitysprojekti 2026 · Ryhmä 1</span><span class="pno"><span>04</span> / 05</span></footer>
+</section>
+
+<!-- ============================== PAGE 5 ============================== -->
+<section class="page" id="sivu-5">
+  <header class="top">
+    <img class="logo" src="assets/hanax-lockup-on-dark.svg" alt="Hanax">
+    <div class="doc-meta"><span><b>Protobooklet</b> · Ryhmä 1</span><span class="dot"></span><span>Testaus</span></div>
+  </header>
+
+  <main class="content">
+    <div class="title-row">
+      <div><p class="kicker"><span class="n">05</span>Testaus</p><h1>Testaus</h1></div>
+      <p class="sub">Pahvimockupista oikeisiin antureihin – kaksi testikierrosta, kahdeksan käyttäjää ja toimiva prototyyppi killan keittiössä.</p>
+    </div>
+
+    <div class="p5-grid">
+      <div class="p5-left">
+        <div>
+          <div class="label"><span class="idx">A</span>Näin testattiin</div>
+          <div class="rounds">
+            <div class="round"><div class="tag">RT7<br>Pilotti</div><p><b>Pahvinen eteispaneeli + paperimagneetit</b> lasihuoneessa, joka esitti omakotitaloa. Skenaario: etsi ja sammuta päälle jääneet laitteet kiireessä. Testaajat pääosin opiskelijoita; ääneen ajattelu ja haastattelu.</p></div>
+            <div class="round"><div class="tag">RT8<br>Testi</div><p><b>Vercel-sovellus puhelimessa tai tietokoneella:</b> kaksi näkymää ja 6 skenaariota (aamukiire, liesi unohtui päälle, mökiltä lähtö…). <b>8 testihenkilöä 30–80 v</b>, omistusasunnot Helsingissä, Espoossa, Vantaalla ja Oulussa; testit kasvokkain hajautetusti, ääneen ajattelu + haastattelu.</p></div>
+            <div class="round"><div class="tag">Demo<br>Proto</div><p><b>Raspberry Pi + MQTT + kameramalli</b> killan keittiössä. Luokitin 95 % held-out-otannalla, mutta ”kiinni”-esimerkit vain yhdeltä ~3 h jaksolta (3.9.2026) – siksi aikaleima ja ”EI TIETOA”.</p></div>
+          </div>
+        </div>
+
+        <div class="card accent" style="padding:2.6mm 3mm">
+          <div class="label" style="margin-bottom:1mm">Tärkein testihavainto</div>
+          <p style="font-size:7.6pt"><b>Markkina on olemassa:</b> ongelma koettiin todelliseksi ja näkymä ymmärrettiin heti ilman ohjeita (RT7, RT8). Suurin este ei ollut käyttöliittymä vaan <b>luottamus</b> – hankala asennus, pilvi ja epävarma anturi (RT8).</p>
+        </div>
+
+        <div>
+          <div class="label"><span class="idx">B</span>Käännekohta testaamisessa</div>
+          <p class="small">RT7:n pahvimockup vaihtui RT8:ssa <b>digitaaliseen appiin</b>, jotta käyttötilanteet ja kaksi näkymää voitiin testata. RT8:n jälkeen paneeli, pohjapiirros ja integraatiot karsittiin; prototyyppi rakennettiin <b>oikeisiin antureihin ja kameramalliin</b>.</p>
+        </div>
+
+        <div>
+          <div class="label"><span class="idx">C</span>Haasteet → ratkaisut</div>
+          <div class="hs-list">
+            <div class="hs"><div class="h"><span class="k">Haaste</span>Kohderyhmä vajaa; ääneen ajattelu jäi osin kirjaamatta</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>8 omistusasujaa 30–80 v, 4 kaupungista; rakenteinen palauteruudukko, jatkossa nauhoitus.</div></div>
+            <div class="hs"><div class="h"><span class="k">Haaste</span>Hanan auki/kiinni-tarrat olivat väärinpäin</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>Tarkistettiin oikea venttiili, opetettiin malli uudelleen; punainen teippi 24.11.</div></div>
+            <div class="hs"><div class="h"><span class="k">Haaste</span>Killan kahvinkeittimiä ei haluttu katkaista</div><div class="arrow">→</div><div class="s"><span class="k">Ratkaisu</span>Pi lukee vain (MQTT subscribe); kytkentä simuloitu selaimessa.</div></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="label"><span class="idx">D</span>Testaamatta / seuraavaksi</div>
+          <p class="small muted">Itseasennus oikeissa kodeissa, akun kesto, pilvettömyys ja Suomi-säilytys, luokittimen lisädata (myös teipin jälkeen), tapahtumaloki ja sähkönkulutus (toive RT8).</p>
+        </div>
+      </div>
+
+      <div class="p5-right">
+        <div class="p5-right-top">
+          <div class="photo-card">
+            <div class="photo-frame"><img src="assets/rt8-test-photo.jpg" alt="RT8-testitilanne: käyttäjä osoittaa puhelimen prototyyppiä"></div>
+            <div class="cap"><b>Aito RT8-testitilanne.</b> Prototyyppi avattiin puhelimesta; käyttäjä ajatteli ääneen ja etsi päälle jääneitä laitteita.</div>
+          </div>
+          <div class="scenario-card">
+            <div class="scenario-frame"><img src="assets/rt8-scenarios.png" alt="RT8-protoyypin valmiit testiskenaariot"></div>
+            <div class="cap"><b>Testiskenaariot.</b> Valmis tilanne valittiin ennen testiä: mm. aamukiire, liesi unohtui päälle, mökiltä lähtö.</div>
+          </div>
+          <div class="card stats-card">
+            <div class="stat-big"><b>8</b><span>testihenkilöä RT8:ssa, 30–80-vuotiaita omistusasujia</span></div>
+            <div class="stat-rows">
+              <div class="sr"><span>Kaupungit</span><b>4</b></div>
+              <div class="sr"><span>Testikierrokset</span><b>2</b></div>
+              <div class="sr"><span>Näkymät RT8:ssa</span><b>2</b></div>
+              <div class="sr"><span>Skenaariot</span><b>6</b></div>
+              <div class="sr"><span>Luokitin held-out*</span><b>95 %</b></div>
+            </div>
+            <p class="xs muted" style="margin-top:auto">*”kiinni”-dataa vain ~3 h jaksolta → pidä prototyyppinä.</p>
+            <div class="stat-quote"><b>”Puhelimella avattava sovellus on helppo ottaa esiin ensimmäistä kertaa uusilla laitteilla.”</b><br>Ryhmän havainto RT8:sta – testit tehtiin omilla puhelimilla.</div>
+          </div>
+        </div>
+
+        <div class="card ba-card">
+          <div class="label" style="margin-bottom:2mm">Mitä prototyyppiin muutettiin testauksen perusteella · ennen / jälkeen</div>
+          <div class="ba-grid">
+            <div class="ba-col">
+              <div class="ba-tag">Ennen · RT7</div>
+              <h3>Pahvi, värit ja eteinen</h3>
+              <ul>
+                <li>Pahvinen paneeli ja paperimagneettikatkaisijat.</li>
+                <li>Testaajat kysyivät: <b>kumpi väri tarkoittaa pois?</b></li>
+                <li>Opiskelijat pienissä asunnoissa; pelkkä näyttö eteisessä.</li>
+                <li>Sammuttaminen oli must have -listalla (RT6), mutta proto ei silti kytkenyt laitteita (RT8).</li>
+              </ul>
+            </div>
+            <div class="ba-arrow">→</div>
+            <div class="ba-col after">
+              <div class="ba-tag">Jälkeen · loppudemo</div>
+              <h3>Sana, puhelin ja yksi lista</h3>
+              <ul>
+                <li>Tila aina sanana: <b>PÄÄLLÄ / POIS</b>; oranssi = päällä.</li>
+                <li>Puhelinsovellus, yksi lista ja tuoreus: ”tarkistettu 12 s sitten”.</li>
+                <li>8 omistusasujaa 30–80 v; kohderyhmää tarkennettiin.</li>
+                <li>Yksi sensori myös tavallisille laitteille; asennus itse. ”EI TIETOA”, jos malli ei näe – ei arvaa.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ba-foot"><b>Myös muut kuin testit vaikuttivat:</b> pohjapiirros jäi pois käyttöönoton vaikeuden vuoksi ja etäsulkeminen siksi, että se vaatisi omat sulkuventtiilit. Ryhmä päätti loppuvaiheessa yhtenäistää materiaalit puhelinsovelluksen tarinaan.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot"><span>Aalto-yliopisto · Käyttäjälähtöinen tuotekehitysprojekti 2026 · Ryhmä 1</span><span class="pno"><span>05</span> / 05</span></footer>
+</section>
+
+</body>
+</html>
